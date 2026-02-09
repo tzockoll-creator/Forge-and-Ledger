@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="en" style="background:#FFFFFF;color-scheme:light only;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light only">
+    <meta name="supported-color-schemes" content="light only">
+    <title>Forge & Ledger — AI Assistants & Financial Planning for DFW Small Businesses</title>
+    <meta name="description" content="AI-powered assistants that handle your phones and book your jobs, plus financial planning that shows you exactly where every dollar goes. Built for DFW small businesses.">
+    <meta name="keywords" content="AI assistant, financial planning, DFW, Dallas Fort Worth, small business, AI receptionist, bookkeeping, cash flow">
+    <meta name="author" content="Forge & Ledger LLC">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Forge & Ledger — AI Assistants & Financial Planning for DFW Small Businesses">
+    <meta property="og:description" content="AI-powered assistants that handle your phones and book your jobs, plus financial planning that shows you exactly where every dollar goes. Built for DFW small businesses.">
+    <meta property="og:site_name" content="Forge & Ledger">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Forge & Ledger — AI Assistants & Financial Planning for DFW Small Businesses">
+    <meta name="twitter:description" content="AI-powered assistants that handle your phones and book your jobs, plus financial planning that shows you exactly where every dollar goes. Built for DFW small businesses.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            color-scheme: light only;
+            --ink: #111827;
+            --paper: #FFFFFF;
+            --warm: #2563EB;
+            --warm-light: #EFF6FF;
+            --warm-dark: #1D4ED8;
+            --slate: #374151;
+            --slate-light: #6B7280;
+            --gold: #0891B2;
+            --gold-light: #ECFEFF;
+            --border: #E5E7EB;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: #FFFFFF;
+            color: #111827;
+            line-height: 1.7;
+            overflow-x: hidden;
+            font-size: 17px;
+        }
+
+        /* NAV */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            padding: 1.25rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #FFFFFF;
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border);
+            transition: all 0.3s ease;
+        }
+
+        .logo {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.4rem;
+            color: var(--ink);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo-mark {
+            width: 32px;
+            height: 32px;
+            background: var(--warm);
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-family: 'DM Serif Display', serif;
+            font-size: 1rem;
+            font-weight: 400;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--slate);
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover { color: var(--ink); }
+
+        .nav-cta {
+            background: var(--warm) !important;
+            color: white !important;
+            padding: 0.6rem 1.4rem;
+            border-radius: 6px;
+            font-weight: 600 !important;
+            transition: background 0.2s !important;
+        }
+
+        .nav-cta:hover { background: var(--warm-dark) !important; }
+
+        /* HERO */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 8rem 2rem 4rem;
+            position: relative;
+            background: #FFFFFF;
+        }
+
+        .hero-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+            text-align: center;
+        }
+
+        .hero-text h1 {
+            font-family: 'DM Serif Display', serif;
+            font-size: clamp(2.5rem, 5vw, 3.8rem);
+            line-height: 1.15;
+            color: #000000;
+            margin-bottom: 1.25rem;
+            font-weight: 400;
+        }
+
+        .hero-text h1 em {
+            color: #2563EB;
+            font-style: italic;
+        }
+
+        .hero-text > p {
+            font-size: 1.2rem;
+            color: #111827;
+            max-width: 600px;
+            margin: 0 auto 2.5rem;
+            line-height: 1.75;
+        }
+
+        .hero-pillars {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-bottom: 2.5rem;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-pillar {
+            background: #FFFFFF;
+            border: 2px solid #E5E7EB;
+            border-radius: 16px;
+            padding: 2rem;
+            text-align: left;
+            transition: all 0.3s ease;
+        }
+
+        .hero-pillar:hover {
+            border-color: #2563EB;
+            box-shadow: 0 4px 20px rgba(37, 99, 235, 0.1);
+        }
+
+        .pillar-icon {
+            width: 48px;
+            height: 48px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .pillar-icon-ai {
+            background: #DBEAFE;
+        }
+
+        .pillar-icon-fp {
+            background: #CCFBF1;
+        }
+
+        .hero-pillar h3 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.3rem;
+            font-weight: 400;
+            margin-bottom: 0.5rem;
+            color: #000000;
+        }
+
+        .hero-pillar p {
+            font-size: 1rem;
+            color: #111827;
+            line-height: 1.65;
+        }
+
+        .pillar-tag {
+            display: inline-block;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            font-weight: 700;
+            padding: 0.3rem 0.65rem;
+            border-radius: 4px;
+            margin-bottom: 0.75rem;
+        }
+
+        .pillar-tag-ai {
+            background: #DBEAFE;
+            color: #1D4ED8;
+        }
+
+        .pillar-tag-fp {
+            background: #CCFBF1;
+            color: #0F766E;
+        }
+
+        .hero-cta-group {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: var(--warm);
+            color: white;
+            padding: 0.9rem 2rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.25s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary:hover {
+            background: var(--warm-dark);
+            transform: translateY(-1px);
+            box-shadow: 0 4px 16px rgba(37, 99, 235, 0.3);
+        }
+
+        .btn-secondary {
+            color: var(--slate);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            transition: color 0.2s;
+        }
+
+        .btn-secondary:hover { color: var(--ink); }
+
+        /* TRUST BAR */
+        .trust-bar {
+            padding: 3rem 2rem;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .trust-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .trust-label {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--slate-light);
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+
+        .trust-logos {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 3rem;
+            flex-wrap: wrap;
+            opacity: 0.55;
+        }
+
+        .trust-logo {
+            font-family: 'DM Sans', sans-serif;
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--ink);
+            letter-spacing: 0.02em;
+        }
+
+        /* PROBLEM */
+        .problem {
+            padding: 6rem 2rem;
+        }
+
+        .problem-inner {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .section-eyebrow {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            color: var(--warm);
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .problem h2 {
+            font-family: 'DM Serif Display', serif;
+            font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+            font-weight: 400;
+            line-height: 1.25;
+            margin-bottom: 1.5rem;
+        }
+
+        .problem p {
+            font-size: 1.15rem;
+            color: var(--slate);
+            line-height: 1.75;
+            max-width: 640px;
+            margin: 0 auto 3rem;
+        }
+
+        .pain-points {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            text-align: left;
+        }
+
+        .pain-card {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.75rem;
+            transition: all 0.3s ease;
+        }
+
+        .pain-card:hover {
+            border-color: var(--warm);
+            box-shadow: 0 4px 20px rgba(37, 99, 235, 0.08);
+        }
+
+        .pain-icon {
+            font-size: 1.8rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .pain-card h3 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.05rem;
+            font-weight: 400;
+            margin-bottom: 0.5rem;
+        }
+
+        .pain-card p {
+            font-size: 0.95rem;
+            color: var(--slate);
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        /* SERVICES */
+        .services {
+            padding: 6rem 2rem;
+            background: #F9F8F6;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .services-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .services-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .services-header h2 {
+            font-family: 'DM Serif Display', serif;
+            font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+            font-weight: 400;
+            margin-bottom: 1rem;
+        }
+
+        .services-header p {
+            color: var(--slate);
+            font-size: 1.15rem;
+            max-width: 550px;
+            margin: 0 auto;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .service-card {
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 2.5rem;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            background: #FFFFFF;
+        }
+
+        .service-card:hover {
+            border-color: var(--warm);
+            box-shadow: 0 8px 30px rgba(37, 99, 235, 0.08);
+        }
+
+        .service-tag {
+            display: inline-block;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            font-weight: 700;
+            padding: 0.35rem 0.75rem;
+            border-radius: 4px;
+            margin-bottom: 1.25rem;
+        }
+
+        .tag-ai {
+            background: var(--warm-light);
+            color: var(--warm);
+        }
+
+        .tag-finance {
+            background: #CCFBF1;
+            color: #0F766E;
+        }
+
+        .service-card h3 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.5rem;
+            font-weight: 400;
+            margin-bottom: 0.75rem;
+        }
+
+        .service-card > p {
+            color: var(--slate);
+            font-size: 1.05rem;
+            line-height: 1.75;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-features {
+            list-style: none;
+            padding: 0;
+        }
+
+        .service-features li {
+            padding: 0.5rem 0;
+            font-size: 1rem;
+            color: var(--ink);
+            display: flex;
+            align-items: flex-start;
+            gap: 0.6rem;
+        }
+
+        .service-features li::before {
+            content: "\2192";
+            color: var(--warm);
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .service-price {
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+        }
+
+        .price-label {
+            font-size: 0.9rem;
+            color: var(--slate-light);
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            font-weight: 600;
+        }
+
+        .price-amount {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.4rem;
+            color: var(--ink);
+        }
+
+        /* BUNDLE */
+        .bundle {
+            padding: 5rem 2rem;
+        }
+
+        .bundle-inner {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .bundle-card {
+            background: var(--warm-light);
+            color: var(--ink);
+            border-radius: 20px;
+            padding: 3rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            border: 2px solid var(--warm);
+        }
+
+        .bundle-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -30%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(37, 99, 235, 0.06) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .bundle-badge {
+            display: inline-block;
+            background: var(--warm);
+            color: white;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-weight: 700;
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            margin-bottom: 1.5rem;
+        }
+
+        .bundle-card h2 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 2rem;
+            font-weight: 400;
+            margin-bottom: 0.75rem;
+            color: var(--ink);
+        }
+
+        .bundle-card > p {
+            color: var(--slate);
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .bundle-pricing {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-bottom: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .bundle-price-item {
+            text-align: center;
+        }
+
+        .bundle-price-num {
+            font-family: 'DM Serif Display', serif;
+            font-size: 2.2rem;
+            color: var(--warm-dark);
+        }
+
+        .bundle-price-desc {
+            font-size: 0.9rem;
+            color: var(--slate);
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+        }
+
+        .bundle-card .btn-primary {
+            background: var(--warm);
+            font-size: 1.05rem;
+            padding: 1rem 2.5rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* HOW IT WORKS */
+        .how-it-works {
+            padding: 6rem 2rem;
+            background: #F9F8F6;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .how-inner {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .how-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .how-header h2 {
+            font-family: 'DM Serif Display', serif;
+            font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+            font-weight: 400;
+        }
+
+        .steps {
+            display: grid;
+            gap: 0;
+        }
+
+        .step {
+            display: grid;
+            grid-template-columns: 60px 1fr;
+            gap: 1.5rem;
+            padding: 2rem 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .step:last-child { border-bottom: none; }
+
+        .step-num {
+            width: 48px;
+            height: 48px;
+            background: var(--warm-light);
+            color: var(--warm);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .step h3 {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1.2rem;
+            font-weight: 400;
+            margin-bottom: 0.4rem;
+        }
+
+        .step p {
+            color: var(--slate);
+            font-size: 1.05rem;
+            line-height: 1.7;
+        }
+
+        /* CTA */
+        .final-cta {
+            padding: 6rem 2rem;
+            text-align: center;
+        }
+
+        .final-cta h2 {
+            font-family: 'DM Serif Display', serif;
+            font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+            font-weight: 400;
+            margin-bottom: 1rem;
+        }
+
+        .final-cta p {
+            color: var(--slate);
+            font-size: 1.15rem;
+            margin-bottom: 2rem;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .final-cta .btn-primary {
+            font-size: 1.05rem;
+            padding: 1rem 2.5rem;
+        }
+
+        .dfw-note {
+            margin-top: 1.5rem;
+            font-size: 0.95rem;
+            color: var(--slate-light);
+        }
+
+        /* FOOTER */
+        footer {
+            padding: 2.5rem 2rem;
+            border-top: 1px solid var(--border);
+            text-align: center;
+        }
+
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-left {
+            font-family: 'DM Serif Display', serif;
+            font-size: 1rem;
+            color: var(--ink);
+        }
+
+        .footer-right {
+            font-size: 0.9rem;
+            color: var(--slate-light);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+            .hero-inner {
+                gap: 2rem;
+            }
+
+            .hero {
+                min-height: auto;
+                padding: 7rem 1.5rem 3rem;
+            }
+
+            .hero-pillars {
+                grid-template-columns: 1fr;
+            }
+
+            .pain-points {
+                grid-template-columns: 1fr;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .bundle-pricing {
+                flex-direction: column;
+                gap: 1.5rem;
+            }
+
+            .nav-links a:not(.nav-cta) {
+                display: none;
+            }
+
+            .trust-logos {
+                gap: 1.5rem;
+            }
+
+            .footer-inner {
+                flex-direction: column;
+                gap: 0.75rem;
+            }
+
+            .step {
+                grid-template-columns: 48px 1fr;
+                gap: 1rem;
+            }
+        }
+
+        /* ANIMATIONS */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* FORCE LIGHT MODE - prevent any dark mode inversion */
+        @media (prefers-color-scheme: dark) {
+            html, body {
+                background-color: #FFFFFF !important;
+                color: #111827 !important;
+            }
+            nav, section, div, footer, header, main, article {
+                background-color: inherit !important;
+            }
+            img, svg {
+                filter: none !important;
+            }
+        }
+    </style>
+</head>
+<body style="background:#FFFFFF !important;color:#111827 !important;">
+
+    <nav>
+        <a href="#" class="logo">
+            <span class="logo-mark">F&L</span>
+            Forge & Ledger
+        </a>
+        <div class="nav-links">
+            <a href="#services">Services</a>
+            <a href="#pricing">Packages</a>
+            <a href="#how">How It Works</a>
+            <a href="mailto:tzockoll@gmail.com" class="nav-cta">Book a Call</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-inner">
+            <div class="hero-text">
+                <h1>Your business deserves a<br><em>smarter back office.</em></h1>
+                <p>AI-powered assistants that handle your phones and book your jobs — plus financial planning that shows you exactly where every dollar goes. Built for DFW small businesses.</p>
+            </div>
+            <div class="hero-pillars">
+                <div class="hero-pillar">
+                    <div class="pillar-icon pillar-icon-ai">🤖</div>
+                    <span class="pillar-tag pillar-tag-ai">AI Assistants</span>
+                    <h3>Never Miss Another Call</h3>
+                    <p>A custom AI receptionist that answers your phones 24/7, books appointments, qualifies leads, and handles FAQs — so you never lose a job to a missed call again.</p>
+                </div>
+                <div class="hero-pillar">
+                    <div class="pillar-icon pillar-icon-fp">📊</div>
+                    <span class="pillar-tag pillar-tag-fp">Financial Planning</span>
+                    <h3>Know Your Numbers Cold</h3>
+                    <p>Custom budgets, cash flow forecasts, and profitability dashboards built in Excel and Google Sheets. No new software — just clarity on your money.</p>
+                </div>
+            </div>
+            <div class="hero-cta-group">
+                <a href="mailto:tzockoll@gmail.com" class="btn-primary">Book a Free Consultation →</a>
+                <a href="#services" class="btn-secondary">See how it works ↓</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="trust-bar">
+        <div class="trust-inner">
+            <div class="trust-label">Our team has built & managed technology at</div>
+            <div class="trust-logos">
+                <span class="trust-logo">Strategy</span>
+                <span class="trust-logo">Wells Fargo</span>
+                <span class="trust-logo">Snap Inc.</span>
+                <span class="trust-logo">American Airlines</span>
+                <span class="trust-logo">Delta Air Lines</span>
+                <span class="trust-logo">Southwest Airlines</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="problem fade-in">
+        <div class="problem-inner">
+            <div class="section-eyebrow">The Problem</div>
+            <h2>You didn't start a business to sit at a desk answering phones and crunching spreadsheets.</h2>
+            <p>But that's where most of your time goes. Meanwhile, missed calls become missed revenue, and your "financial plan" is checking your bank balance and hoping for the best.</p>
+            <div class="pain-points">
+                <div class="pain-card">
+                    <div class="pain-icon">📵</div>
+                    <h3>Missed Calls, Lost Jobs</h3>
+                    <p>You miss 30–60% of incoming calls. Each one is a potential $500–$5,000 job walking to your competitor.</p>
+                </div>
+                <div class="pain-card">
+                    <div class="pain-icon">📊</div>
+                    <h3>Flying Blind Financially</h3>
+                    <p>No real budget. No cash flow forecast. You find out about problems when the bank account gets low.</p>
+                </div>
+                <div class="pain-card">
+                    <div class="pain-icon">🕐</div>
+                    <h3>No Time for What Matters</h3>
+                    <p>You're stuck doing admin work instead of running crews, closing deals, and growing the business.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services fade-in" id="services">
+        <div class="services-inner">
+            <div class="services-header">
+                <div class="section-eyebrow">What We Do</div>
+                <h2>Two services. One smarter business.</h2>
+                <p>We handle the technology and the finances so you can focus on the work you actually love.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <span class="service-tag tag-ai">AI Assistant</span>
+                    <h3>Never Miss Another Call</h3>
+                    <p>A custom AI assistant trained on your business that answers calls, chats, texts, and books appointments around the clock. It sounds like your best employee — because we build it to.</p>
+                    <ul class="service-features">
+                        <li>Answers phones, web chat, and SMS 24/7</li>
+                        <li>Books appointments directly on your calendar</li>
+                        <li>Qualifies leads and captures customer info</li>
+                        <li>Answers FAQs specific to your business</li>
+                        <li>Escalates urgent issues to you immediately</li>
+                    </ul>
+                    <div class="service-price">
+                        <a href="mailto:tzockoll@gmail.com" class="btn-secondary">Learn More →</a>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <span class="service-tag tag-finance">Financial Planning</span>
+                    <h3>Know Your Numbers Cold</h3>
+                    <p>A custom financial dashboard and planning system built in the tools you already use. No new software to learn — just clarity on where your money goes and where it should go next.</p>
+                    <ul class="service-features">
+                        <li>Custom budget and cash flow dashboard</li>
+                        <li>Monthly revenue and expense tracking</li>
+                        <li>Job costing and profitability analysis</li>
+                        <li>Break-even and scenario planning</li>
+                        <li>Monthly or quarterly review sessions</li>
+                    </ul>
+                    <div class="service-price">
+                        <a href="mailto:tzockoll@gmail.com" class="btn-secondary">Learn More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bundle fade-in" id="pricing">
+        <div class="bundle-inner">
+            <div class="bundle-card">
+                <span class="bundle-badge">Most Popular</span>
+                <h2>The Full Package</h2>
+                <p>Most clients choose both services together — your AI assistant feeds data directly into your financial dashboards, giving you a complete picture of your business on autopilot.</p>
+                <p style="font-size: 1.05rem; color: #374151; margin-bottom: 2rem; max-width: 500px; margin-left: auto; margin-right: auto;">Every business is different. We'll scope a plan that fits your size, call volume, and goals — and walk you through exactly what it costs before you commit to anything.</p>
+                <a href="mailto:tzockoll@gmail.com" class="btn-primary">Book a Free Discovery Call →</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-it-works fade-in" id="how">
+        <div class="how-inner">
+            <div class="how-header">
+                <div class="section-eyebrow">How It Works</div>
+                <h2>Up and running in two weeks.</h2>
+            </div>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-num">1</div>
+                    <div>
+                        <h3>Free Discovery Call</h3>
+                        <p>We learn about your business, your biggest headaches, and where you're leaving money on the table. Takes 30 minutes, costs nothing.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-num">2</div>
+                    <div>
+                        <h3>We Build Your Systems</h3>
+                        <p>Your AI assistant gets trained on your services, pricing, availability, and FAQs. Your financial dashboard gets built around your actual revenue streams and cost structure.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-num">3</div>
+                    <div>
+                        <h3>Launch & Test</h3>
+                        <p>We go live, monitor everything closely for the first week, and fine-tune until it runs like clockwork. You'll know exactly how many calls are being handled and how your numbers look.</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-num">4</div>
+                    <div>
+                        <h3>Ongoing Support & Insights</h3>
+                        <p>Monthly check-ins to optimize your assistant, review your financials, and make sure everything is earning its keep. We're a text away if you need us.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="final-cta fade-in" id="contact">
+        <h2>Ready to stop leaving money on the table?</h2>
+        <p>Book a free 30-minute call. We'll show you exactly how many calls you're missing and what your financial blind spots are costing you.</p>
+        <a href="mailto:tzockoll@gmail.com" class="btn-primary">Book Your Free Call →</a>
+        <p class="dfw-note">Proudly serving small businesses across Dallas–Fort Worth.</p>
+    </section>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-left">Forge & Ledger</div>
+            <div class="footer-right">&copy; 2026 Forge & Ledger LLC &middot; Dallas–Fort Worth, Texas</div>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll fade-in animation
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // Nav background on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.style.boxShadow = '0 1px 10px rgba(0,0,0,0.06)';
+            } else {
+                nav.style.boxShadow = 'none';
+            }
+        });
+    </script>
+
+</body>
+</html>
